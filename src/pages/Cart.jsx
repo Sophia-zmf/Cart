@@ -29,7 +29,7 @@ export default function Cart() {
     },0)
   return (
     <div>
-        <h1>Cart---购物车页面</h1>
+        <h1>Cart---购物车页面的内容</h1>
         {/* 3.商品数据的渲染 */}
         {/* cellPadding：文字和边框的距离（内边距）borderCollapse:'collapse'：合并边距 变成单线 */}
         <table border="1" cellPadding='10' style={{width:'100%',borderCollapse:'collapse',margin:'20px'}}>
